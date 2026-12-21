@@ -1,0 +1,246 @@
+# reading-room.yaml: the Reading Room's settings for this vault.
+#
+# This is the sample vault, "A year of slowing down": one person's notes from the
+# year they left a fast job, dug a vegetable garden and took up woodworking. It is
+# also a worked example. Copy what fits your own vault and leave the rest; every
+# setting is optional, and anything left out falls back to a sensible default.
+#
+# The notes use a few frontmatter fields, kept simple on purpose:
+#   type     what kind of note it is: reflection, idea, teacher, session,
+#            question, practice, or map (one of the three books)
+#   sources  whose words a note came through: a teacher, with the work in
+#            brackets, like "Seneca (Of the Shortness of Life)", or "Ruth Hale"
+#   status   for questions: open, seed, partly settled or settled
+#   review   for questions: the month to look at it again, like 2025-11
+#   date     the day the note was written
+#   role     for teachers: what they are, like "essayist" or "coach"
+
+# ---------------------------------------------------------------------------
+# Books: the shelves on the home page, in order. Each book is a map note whose
+# "##" and "###" headings become its chapters, and whose links become its pages.
+# `colour` is the cloth of the spine; `light` is the book's colour in the cloud.
+books:
+  - note: Ideas
+    name: Ideas
+    colour: "#34506B"
+    light: "#6E8FE0"
+  - note: Days
+    name: Days
+    colour: "#7A4458"
+    light: "#D06A98"
+  - note: Making
+    name: Making
+    colour: "#55603A"
+    light: "#A8C05A"
+
+# ---------------------------------------------------------------------------
+# The back room: working files kept out of the library but still readable.
+backroom:
+  folders: [templates]
+  files: [log.md]
+  lede: "The working files: the log of the year, and the templates new notes start from. They are kept out of the library, but here when you want them."
+
+# What the Reading Room calls your devices, in a few messages.
+words:
+  computer: computer
+  tablet: tablet
+
+# ---------------------------------------------------------------------------
+# Sources: where a note's words came from.
+sources:
+  # The frontmatter field that names them.
+  fields: [sources]
+  # Notes of these types are voices with a room of their own: the five teachers,
+  # and Ruth Hale, the coach.
+  voiceTypes: [teacher]
+  # A teacher whose `role` matches this pattern is someone you have sessions
+  # with, not someone you read. Here that is Ruth, whose role is "coach".
+  roleField: role
+  practitionerRoles: coach
+
+# ---------------------------------------------------------------------------
+# Voices: whose voice each page is in. The label sits under every page title,
+# and its colour family (`key`) tints the page: own, outside, session,
+# question, craft or map. The first rule that matches a note wins.
+#
+# A rule's `text` can name the note's sources with placeholders:
+#   {teachers}       the sources that are not people you have sessions with
+#   {practitioners}  the sources you have sessions with (here, Ruth)
+#   {people}         practitioners, and anyone whose note type is a person type
+#   {role} / {A role}  the note's own role, with "A" or "An" in front if you like
+#   {bookCount}      how many books there are, as a word
+# `text` can also be a set of named alternatives. Each is named by the
+# placeholders it needs, joined with "+" (like `teachers+practitioners`), and
+# the first whose placeholders all have a value is used. `none` needs nothing,
+# so it wins wherever it sits: put it last. If no alternative fits, the rule is
+# passed over and the next one is tried.
+#
+# Text that starts with "{" must be in quotes, or the file stops being valid
+# YAML: text: "{A role} you see once a month".
+voices:
+  # The person's own reflections: the heart of the vault.
+  - when: { type: reflection }
+    key: own
+    text:
+      practitioners: "From your own year, after talking it through with {practitioners}"
+      teachers: "From your own year, with {teachers} in mind"
+      none: From your own year
+
+  # Ideas from the teachers, in the teacher's words first, then yours.
+  - when: { type: idea }
+    key: outside
+    text:
+      teachers: "An idea from {teachers}"
+      none: An idea from one of the teachers
+
+  # The voices themselves. Ruth first: a teacher whose role is a practitioner role.
+  - when: { type: teacher, practitioner: true }
+    key: session
+    text: "{A role} you see once a month"
+  - when: { type: teacher }
+    key: outside
+    text:
+      role: "{A role} you are reading"
+      none: A teacher you are reading
+
+  # Notes from the monthly sessions.
+  - when: { type: session }
+    key: session
+    text: "A session with {practitioners|your coach}"
+
+  # Questions, by how settled they are (see `questions` below).
+  - when: { type: question, status: ^settled }
+    key: question
+    text: A question you once held, now settled
+  - when: { type: question, status: ^partly }
+    key: question
+    text: A question you are holding, partly settled
+  - when: { type: question, status: ^seed }
+    key: question
+    text: A question just planted
+  - when: { type: question }
+    key: question
+    text: An open question you are holding
+
+  # Practices: things done on purpose, again and again.
+  - when: { type: practice }
+    key: craft
+    text:
+      people: "Something you practise, from {people}"
+      teachers: "Something you practise, after {teachers}"
+      none: Something you practise
+
+  # The books themselves.
+  - when: { type: map }
+    key: map
+    text: "One of the {bookCount} books"
+
+# ---------------------------------------------------------------------------
+# The voices section: its name and introduction, how the voices are grouped,
+# and the order of pages inside a voice's room.
+rooms:
+  title: Voices
+  lede: The teachers you read this year and the coach you saw each month, each with every page that came through them.
+  groups:
+    - { key: session, heading: Sessions }
+    - { key: outside, heading: Teachers }
+  otherHeading: Others
+  # In a teacher's room: their ideas first, then what you made of them.
+  order: [idea, session, practice, reflection, question]
+
+# Only notes with a `type` count as pages, so a quick note without frontmatter
+# stays out of today's page, the history and the counts (it can still be read).
+# The books and the back room never count as pages.
+pages:
+  requireType: true
+
+# ---------------------------------------------------------------------------
+# The questions room. A question stays open until its status says settled.
+questions:
+  types: [question]
+  settled:
+    question: [settled]
+  # "seed": just planted, shown on its own.
+  seed: [seed]
+  # A status that starts with "partly" (in any case) shows as partly settled.
+  partly: [partly]
+  # A month in `review` makes the question ripe to revisit from that month on.
+  review: review
+  title: Questions you are holding
+  lede: The questions this year raised, and how far each has come.
+
+# The page of the day is drawn from these kinds of notes.
+today:
+  types: [reflection, idea, practice, question]
+
+# The heading above "the other pages of this kind", by note type.
+neighbours:
+  reflection: Other pages from your year
+  idea: Other ideas from the teachers
+  teacher: The other voices
+  session: Other sessions with Ruth
+  question: Other questions you are holding
+  practice: Other things you practise
+
+# ---------------------------------------------------------------------------
+# History: when each page was written comes from its `date` field. The log is
+# a note of short dated entries; each "## 2025-03-15 — Dug the first bed" line
+# starts one, and the pages it links to are shown with it. `heading` is a
+# pattern with two groups in brackets: the date, then the entry's title. The
+# log lives in the back room here; a log in the library also counts as a page.
+history:
+  dateField: date
+  log:
+    file: log.md
+    heading: ^##\s+(\d{4}-\d{2}-\d{2})\s+[—–-]\s+(.+?)\s*$
+    noun: entry
+    plural: entries
+
+# ---------------------------------------------------------------------------
+# Threads: pages to read in order, across the books. Each needs an `id` (a
+# short key, used in the thread's address), a `title`, and `notes`: note
+# titles, in reading order. `about` is optional. To keep them in a file of
+# their own, write `threads: { file: threads.yaml }` instead of the list.
+threads:
+  - id: learning-to-wait
+    title: Learning to wait
+    about: From the first impatient weeks to garlic that won't be ready until July.
+    notes:
+      - Waiting loses today
+      - Let it flower first
+      - Seed trays on the kitchen windowsill
+      - Wait for the dish to come round
+      - Glue dries overnight
+      - Is waiting the same as putting things off
+      - Planting garlic in October
+      - Falling when ripe
+  - id: saying-no
+    title: Saying no
+    about: The promotion, the friend's startup, and the small refusals in between.
+    notes:
+      - The promotion I turned down
+      - Leave some things alone entirely
+      - The no list
+      - Is this one of the unnecessary things
+      - Saying no to Tom's startup
+      - A day's grace before answering
+      - Do I owe anyone an explanation
+  - id: the-empty-afternoon
+    title: The empty afternoon
+    about: Boredom, and two teachers who disagree about it.
+    notes:
+      - Three o'clock in the afternoon
+      - Ground left idle runs to weeds
+      - Idle hours counted as lost
+      - Have you not lived
+      - A broad margin
+      - Is boredom a signal or a habit
+      - Learning to be bored
+
+# ---------------------------------------------------------------------------
+# The librarian (on your own computer only): how it describes whose voice a
+# page is in, how it keeps them apart, and where it looks for unwritten gaps.
+librarian:
+  voices: "the reader's own year, an idea from a teacher, a session with their coach, an open question"
+  apart: Never present a teacher's or the coach's words as the reader's own, or as fact.
+  gapTypes: [reflection, idea, question, practice]

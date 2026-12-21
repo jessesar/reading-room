@@ -1,0 +1,16 @@
+# The privacy check's public allow list: names that may appear in the public
+# tree even if your vault has a note or a source by that name. One per line,
+# any case; # starts a comment.
+#
+# Words from your own vault (ordinary words that happen to be note titles)
+# belong in a private allow list of your own, passed with --allow, never here:
+# this file is published, and a list of your titles would say something about you.
+
+# The sample vault's teachers: public-domain authors, quoted with sources.
+Seneca
+Marcus Aurelius
+Epictetus
+Thoreau
+Montaigne
+# The sample vault's invented coach.
+Ruth Hale

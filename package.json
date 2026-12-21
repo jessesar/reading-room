@@ -1,0 +1,27 @@
+{
+  "name": "reading-room",
+  "version": "0.1.0",
+  "description": "A calm local reader for your Obsidian vault",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "inspect": "node tools/inspect-vault.mjs",
+    "test": "node --test",
+    "test:private": "node tools/private-tests.mjs",
+    "snapshot:record": "node tools/snapshot/run.mjs record",
+    "snapshot:check": "node tools/snapshot/run.mjs check",
+    "snapshot:shots": "node tools/snapshot/shots.mjs",
+    "demo:export": "node tools/export-demo.mjs sample-vault out --name \"A year of slowing down\"",
+    "release:zip": "node tools/release-zip.mjs"
+  },
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/literata": "^5.3.0",
+    "markdown-it": "^15.0.3",
+    "qrcode-terminal": "^0.12.0",
+    "three": "^0.187.0",
+    "yaml": "^2.9.1"
+  },
+  "private": true
+}
