@@ -5,30 +5,50 @@
 # also a worked example. Copy what fits your own vault and leave the rest; every
 # setting is optional, and anything left out falls back to a sensible default.
 #
-# The notes use a few frontmatter fields, kept simple on purpose:
-#   type     what kind of note it is: reflection, idea, teacher, session,
-#            question, practice, or map (one of the three books)
-#   sources  whose words a note came through: a teacher, with the work in
-#            brackets, like "Seneca (Of the Shortness of Life)", or "Ruth Hale"
-#   status   for questions: open, seed, partly settled or settled
-#   review   for questions: the month to look at it again, like 2025-11
-#   date     the day the note was written
-#   role     for teachers: what they are, like "essayist" or "coach"
+# The notes follow one convention: one `type` per note, matching its folder.
+#   pattern     something that keeps happening in your own life (patterns/)
+#   event       something that happened, with the day in `when` (events/)
+#   decision    a choice made between real alternatives (decisions/)
+#   concept     a claim from a teacher, in their words first (concepts/)
+#   source      a teacher you read, or the coach you see (sources/)
+#   recording   notes from a session with the coach (recordings/)
+#   tension     two positions, both defensible, not yet settled (tensions/)
+#   question    one position, and something not yet known (questions/)
+#   practice    something done on purpose, again and again (practices/)
+#   synthesis   threads drawn across many notes (synthesis/)
+#   moc         a map: one of the three books
+# Other fields:
+#   sources         whose words a note came through: a teacher, or "Ruth Hale"
+#   speaker         who speaks in a recording
+#   mode            what kind of recording it is: "reading" is a personal session
+#   status          for tensions: open, seed, partially-resolved or resolved;
+#                   for questions: open, seed, answered or dropped
+#   review          for tensions: the month to look at it again, like 2025-11
+#   since           when a pattern, practice or tension was first named
+#   role            for sources: "teacher" or "coach"
+#   date_processed  the day the note was written up
+#   tags            topics, starting with the note's type
+
+# The fields that say what kind a note is and how far along it is. These are
+# the defaults; a vault that calls them something else names its own here.
+fields:
+  type: type
+  status: status
 
 # ---------------------------------------------------------------------------
 # Books: the shelves on the home page, in order. Each book is a map note whose
 # "##" and "###" headings become its chapters, and whose links become its pages.
 # `colour` is the cloth of the spine; `light` is the book's colour in the cloud.
 books:
-  - note: Ideas
+  - note: Ideas Map
     name: Ideas
     colour: "#34506B"
     light: "#6E8FE0"
-  - note: Days
+  - note: Days Map
     name: Days
     colour: "#7A4458"
     light: "#D06A98"
-  - note: Making
+  - note: Making Map
     name: Making
     colour: "#55603A"
     light: "#A8C05A"
@@ -36,7 +56,7 @@ books:
 # ---------------------------------------------------------------------------
 # The back room: working files kept out of the library but still readable.
 backroom:
-  folders: [templates]
+  folders: [_templates]
   files: [log.md]
   lede: "The working files: the log of the year, and the templates new notes start from. They are kept out of the library, but here when you want them."
 
@@ -50,13 +70,17 @@ words:
 sources:
   # The frontmatter field that names them.
   fields: [sources]
+  # Recordings name who speaks in a field of their own.
+  speaker: speaker
   # Notes of these types are voices with a room of their own: the five teachers,
   # and Ruth Hale, the coach.
-  voiceTypes: [teacher]
-  # A teacher whose `role` matches this pattern is someone you have sessions
+  voiceTypes: [source]
+  # A source whose `role` matches this pattern is someone you have sessions
   # with, not someone you read. Here that is Ruth, whose role is "coach".
   roleField: role
   practitionerRoles: coach
+  # Not voices: patterns list "own observation" among their sources.
+  skip: ^own\b
 
 # ---------------------------------------------------------------------------
 # Voices: whose voice each page is in. The label sits under every page title,
@@ -67,6 +91,7 @@ sources:
 #   {teachers}       the sources that are not people you have sessions with
 #   {practitioners}  the sources you have sessions with (here, Ruth)
 #   {people}         practitioners, and anyone whose note type is a person type
+#   {speaker}        the name in the `speaker` field
 #   {role} / {A role}  the note's own role, with "A" or "An" in front if you like
 #   {bookCount}      how many books there are, as a word
 # `text` can also be a set of named alternatives. Each is named by the
@@ -78,49 +103,66 @@ sources:
 # Text that starts with "{" must be in quotes, or the file stops being valid
 # YAML: text: "{A role} you see once a month".
 voices:
-  # The person's own reflections: the heart of the vault.
-  - when: { type: reflection }
+  # Your own year: what keeps happening, what happened, what you chose.
+  - when: { type: pattern }
     key: own
     text:
-      practitioners: "From your own year, after talking it through with {practitioners}"
+      people: "From your own year, named with {people}"
       teachers: "From your own year, with {teachers} in mind"
       none: From your own year
+  - when: { type: event }
+    key: own
+    text: From the year, as it happened
+  - when: { type: decision }
+    key: own
+    text: A choice you settled on
 
   # Ideas from the teachers, in the teacher's words first, then yours.
-  - when: { type: idea }
+  - when: { type: concept }
     key: outside
     text:
       teachers: "An idea from {teachers}"
       none: An idea from one of the teachers
 
-  # The voices themselves. Ruth first: a teacher whose role is a practitioner role.
-  - when: { type: teacher, practitioner: true }
+  # The voices themselves. Ruth first: a source whose role is a practitioner role.
+  - when: { type: source, practitioner: true }
     key: session
     text: "{A role} you see once a month"
-  - when: { type: teacher }
+  - when: { type: source }
     key: outside
     text:
       role: "{A role} you are reading"
       none: A teacher you are reading
 
-  # Notes from the monthly sessions.
-  - when: { type: session }
+  # Sessions with Ruth are recordings in the "reading" mode: a personal session.
+  - when: { type: recording, mode: ^reading$ }
     key: session
-    text: "A session with {practitioners|your coach}"
+    text: "Your monthly hour with {speaker|your coach}"
+  - when: { type: recording }
+    key: outside
+    text: "Spoken by {speaker|someone unnamed}"
 
-  # Questions, by how settled they are (see `questions` below).
-  - when: { type: question, status: ^settled }
+  # Tensions, by how settled they are (see `questions` below).
+  - when: { type: tension, status: ^resolved }
     key: question
     text: A question you once held, now settled
-  - when: { type: question, status: ^partly }
+  - when: { type: tension, status: ^partially }
     key: question
     text: A question you are holding, partly settled
-  - when: { type: question, status: ^seed }
+  - when: { type: tension, status: ^seed }
     key: question
     text: A question just planted
-  - when: { type: question }
+  - when: { type: tension }
     key: question
     text: An open question you are holding
+
+  # Questions: one position, and something not yet known.
+  - when: { type: question, status: [^answered, ^dropped] }
+    key: question
+    text: Something you were asking, now answered
+  - when: { type: question }
+    key: question
+    text: Something you are asking
 
   # Practices: things done on purpose, again and again.
   - when: { type: practice }
@@ -130,8 +172,11 @@ voices:
       teachers: "Something you practise, after {teachers}"
       none: Something you practise
 
-  # The books themselves.
-  - when: { type: map }
+  # Threads across the year, and the books themselves.
+  - when: { type: synthesis }
+    key: map
+    text: The year, read back across many pages
+  - when: { type: moc }
     key: map
     text: "One of the {bookCount} books"
 
@@ -145,8 +190,8 @@ rooms:
     - { key: session, heading: Sessions }
     - { key: outside, heading: Teachers }
   otherHeading: Others
-  # In a teacher's room: their ideas first, then what you made of them.
-  order: [idea, session, practice, reflection, question]
+  # In a voice's room: their own words first, then what you made of them.
+  order: [concept, recording, practice, pattern, decision, event, tension, question, synthesis]
 
 # Only notes with a `type` count as pages, so a quick note without frontmatter
 # stays out of today's page, the history and the counts (it can still be read).
@@ -155,41 +200,48 @@ pages:
   requireType: true
 
 # ---------------------------------------------------------------------------
-# The questions room. A question stays open until its status says settled.
+# The questions room: tensions and questions. Each stays open until its status
+# says it is settled.
 questions:
-  types: [question]
+  types: [tension, question]
   settled:
-    question: [settled]
+    tension: [resolved]
+    question: [answered, dropped]
   # "seed": just planted, shown on its own.
   seed: [seed]
-  # A status that starts with "partly" (in any case) shows as partly settled.
-  partly: [partly]
-  # A month in `review` makes the question ripe to revisit from that month on.
+  # A status that starts with "partially" (in any case) shows as partly settled.
+  partly: [partially]
+  # A month in `review` makes a tension ripe to revisit from that month on.
   review: review
   title: Questions you are holding
-  lede: The questions this year raised, and how far each has come.
+  lede: The tensions and questions this year raised, and how far each has come.
 
 # The page of the day is drawn from these kinds of notes.
 today:
-  types: [reflection, idea, practice, question]
+  types: [pattern, concept, tension, practice]
 
 # The heading above "the other pages of this kind", by note type.
 neighbours:
-  reflection: Other pages from your year
-  idea: Other ideas from the teachers
-  teacher: The other voices
-  session: Other sessions with Ruth
-  question: Other questions you are holding
+  pattern: Other pages from your own year
+  event: More from the year as it happened
+  decision: Other choices you settled on
+  concept: Other ideas from the teachers
+  source: The other voices
+  recording: Other sessions with Ruth
+  tension: Other questions you are holding
+  question: Other things you are asking
   practice: Other things you practise
+  synthesis: Other readings back across the year
 
 # ---------------------------------------------------------------------------
-# History: when each page was written comes from its `date` field. The log is
-# a note of short dated entries; each "## 2025-03-15 — Dug the first bed" line
-# starts one, and the pages it links to are shown with it. `heading` is a
-# pattern with two groups in brackets: the date, then the entry's title. The
-# log lives in the back room here; a log in the library also counts as a page.
+# History: when each page was written up comes from its `date_processed`
+# field. The log is a note of short dated entries, newest first; each
+# "## 2025-03-15 — Dug the first bed" line starts one, and the pages it links
+# to are shown with it. `heading` is a pattern with two groups in brackets: the
+# date, then the entry's title. The log lives in the back room here; a log in
+# the library also counts as a page.
 history:
-  dateField: date
+  dateField: date_processed
   log:
     file: log.md
     heading: ^##\s+(\d{4}-\d{2}-\d{2})\s+[—–-]\s+(.+?)\s*$
@@ -206,41 +258,41 @@ threads:
     title: Learning to wait
     about: From the first impatient weeks to garlic that won't be ready until July.
     notes:
-      - Waiting loses today
-      - Let it flower first
-      - Seed trays on the kitchen windowsill
-      - Wait for the dish to come round
-      - Glue dries overnight
-      - Is waiting the same as putting things off
-      - Planting garlic in October
-      - Falling when ripe
+      - Waiting Loses Today
+      - Nothing Great Is Produced Suddenly
+      - Seed Trays Sown March 2025
+      - Wait for the Dish to Come Round
+      - Some Things Fail if Checked
+      - Waiting vs Putting Off
+      - Garlic Planted October 2025
+      - End Like a Ripe Olive
   - id: saying-no
     title: Saying no
     about: The promotion, the friend's startup, and the small refusals in between.
     notes:
-      - The promotion I turned down
-      - Leave some things alone entirely
-      - The no list
-      - Is this one of the unnecessary things
-      - Saying no to Tom's startup
-      - A day's grace before answering
-      - Do I owe anyone an explanation
+      - Promotion Turned Down
+      - Some Things Must Be Left Alone Entirely
+      - The No List
+      - Ask Whether It Is Necessary
+      - Callum's Startup Declined
+      - A Day's Grace Before Answering
+      - Owing an Explanation vs Owing the Truth
   - id: the-empty-afternoon
     title: The empty afternoon
-    about: Boredom, and two teachers who disagree about it.
+    about: Boredom, and the teachers who disagree about it.
     notes:
-      - Three o'clock in the afternoon
-      - Ground left idle runs to weeds
-      - Idle hours counted as lost
-      - Have you not lived
-      - A broad margin
-      - Is boredom a signal or a habit
-      - Learning to be bored
+      - The Three O'Clock Itch
+      - Idle Ground Runs to Weeds
+      - Idle Hours Count as Lost
+      - A Day Lived Is Not a Day Lost
+      - A Broad Margin Is Not Lost Time
+      - Boredom as Signal or Habit
+      - Boredom Is a Machine Winding Down
 
 # ---------------------------------------------------------------------------
 # The librarian (on your own computer only): how it describes whose voice a
 # page is in, how it keeps them apart, and where it looks for unwritten gaps.
 librarian:
-  voices: "the reader's own year, an idea from a teacher, a session with their coach, an open question"
+  voices: "the reader's own year (patterns, events, decisions), an idea from a teacher, a session with their coach, an open tension or question"
   apart: Never present a teacher's or the coach's words as the reader's own, or as fact.
-  gapTypes: [reflection, idea, question, practice]
+  gapTypes: [pattern, concept, tension, question, practice]

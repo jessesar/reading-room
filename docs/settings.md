@@ -70,7 +70,7 @@ The shelves on the home page, in order. A book is either a **map note** or a **f
 
 ```yaml
 books:
-  - note: Ideas          # the title of the map note
+  - note: Ideas Map      # the title of the map note
     name: Ideas          # the name on the spine (optional; defaults to the title)
     colour: "#34506B"    # the cloth of the spine (required for a map note, #RRGGBB, in quotes)
     light: "#6E8FE0"     # the book's colour in the cloud (optional; a lighter shade of colour)
@@ -123,12 +123,12 @@ How notes say where their words came from. This feeds the voice lines (see [`voi
 ```yaml
 sources:
   fields: [sources, author]        # frontmatter fields that list a note's sources
-  voiceTypes: [teacher]            # note types that are voices: each gets a room, even before anything cites it
+  voiceTypes: [source]             # note types that are voices: each gets a room, even before anything cites it
   personTypes: [person]            # note types that are people in your life
   roleField: role                  # the field on a voice's own note saying what they are
   practitionerRoles: coach|therapist   # a pattern: roles you have sessions with, not read
   speaker: speaker                 # a field naming who speaks in a recording
-  skip: ^(me|own notes)$           # a pattern: names in sources that aren't voices
+  skip: ^(me|own observation)$     # a pattern: names in sources that aren't voices
 ```
 
 - A field can hold one name or a list, plain or as `[[links]]`: `sources: [Seneca, "[[Ruth Hale]]"]`.
@@ -146,10 +146,10 @@ The line under every page title saying whose voice the page is in ("From your ow
 
 ```yaml
 voices:
-  - when: { type: reflection }
+  - when: { type: pattern }
     key: own
     text: From your own experience
-  - when: { type: idea }
+  - when: { type: concept }
     key: outside
     text:
       teachers: "An idea from {teachers}"
@@ -168,7 +168,7 @@ Every condition given must hold. Leave `when` out to match every note (useful as
 
 | Condition | Matches |
 |---|---|
-| `type: idea` | the note's type (see [`fields`](#fields)), exactly; or a list: `type: [idea, quote]` |
+| `type: concept` | the note's type (see [`fields`](#fields)), exactly; or a list: `type: [concept, quote]` |
 | `has: teachers` | the named placeholder (see below) has something in it; or a list: `has: [teachers, practitioners]`, all of them |
 | `practitioner: true` | the note is itself a voice whose role is a practitioner role (see [`sources`](#sources)); `false` for the opposite |
 | `shelvedIn: { book: Making, chapter: ^Wood }` | the note is on a book's shelf, in a matching chapter of a matching book. Both are patterns; `book` matches the book's name or its note's title. Give either, both, or neither: `shelvedIn: {}` matches any note that is on a shelf at all. |
@@ -207,7 +207,7 @@ Plain text, with placeholders in braces:
 
 ### What is reported
 
-A rule with an unknown key, a placeholder that doesn't exist, a pattern that can't be read, or a part that isn't a rule is reported (as "rule 3 (type: idea): …") and skipped. The other rules still apply, in order.
+A rule with an unknown key, a placeholder that doesn't exist, a pattern that can't be read, or a part that isn't a rule is reported (as "rule 3 (type: concept): …") and skipped. The other rules still apply, in order.
 
 **Default:** no rules. Every page is "A note" in grey; a book is "One of the three books" (or "A map of your notes" when there is only one); a working file is "A working file".
 
@@ -222,9 +222,9 @@ rooms:
   groups:                          # sections of the voices page, in order
     - { key: session, heading: Sessions }
     - { key: outside, heading: Teachers }
-    - { names: [Anna, Tom], heading: Friends }   # people by name, even without a note of their own
+    - { names: [Anna, Ben], heading: Friends }   # people by name, even without a note of their own
   otherHeading: Others             # the heading for voices in no group
-  order: [idea, session, reflection]   # in a voice's room: pages of these types first, in this order
+  order: [concept, recording, pattern]   # in a voice's room: pages of these types first, in this order
 ```
 
 - A group gathers voices by `key` (the colour key of their own note's voice line; a voice with no note of its own counts as `outside`), or by `names` (the voices' names, ignoring case), or both. Groups with `names` take their people first, wherever they sit in the list; then each remaining voice goes in the first `key` group that fits. Groups appear on the page in the order you list them.
@@ -277,7 +277,7 @@ Today's page on the home page is one page a day, kept for the day, preferring pa
 
 ```yaml
 today:
-  types: [reflection, idea, practice]
+  types: [pattern, concept, practice]
 ```
 
 **Default:** any page.
@@ -288,8 +288,8 @@ At the foot of a page opened outside a book, the Reading Room lists the other pa
 
 ```yaml
 neighbours:
-  idea: Other ideas from the teachers
-  session: Other sessions with Ruth
+  concept: Other ideas from the teachers
+  recording: Other sessions with Ruth
 ```
 
 **Default:** "Others of this kind". (Opened from a book, a page shows its chapter instead.)
@@ -346,7 +346,7 @@ The librarian is the optional assistant behind **Ask**, running on a local model
 librarian:
   voices: "the reader's own year, an idea from a teacher, a session with their coach, an open question"
   apart: Never present a teacher's or the coach's words as the reader's own, or as fact.
-  gapTypes: [reflection, idea, question]
+  gapTypes: [pattern, concept, tension]
 ```
 
 - `voices`: one line naming the kinds of voice in your notes. It completes the sentence "Each page says whose voice it is: …".
@@ -366,7 +366,7 @@ Not settings, but worth knowing when you write notes. Two Obsidian callouts get 
 > What it feels like to finish something by hand.
 
 > [!contradiction] Montaigne sees this differently
-> See [[Idle hours counted as lost]].
+> See [[Idle Hours Count as Lost]].
 ```
 
 A `gap` is labelled "Not yet written — yours to fill"; a `contradiction` is "Another note sees this differently", with your title if you give one. Other callouts show as quiet asides, with their title.

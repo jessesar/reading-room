@@ -2,7 +2,7 @@
 
 A calm place to read your Obsidian vault. It runs on your own computer, reads your notes and **never writes to them**, works with the internet off, and sends nothing anywhere. Obsidian stays the workshop; this is the library. Your notes become books with chapters, every page says whose voice it is in (your own, a teacher's, a session's), the questions you are holding wait in a room of their own, and the whole vault floats as a cloud you can fly through.
 
-![The Reading Room](docs/screenshot.png)
+![A page in the Reading Room: its chapter on the left, and the line under the title saying whose voice it is in](docs/screenshot.png)
 
 ## Quick start
 
@@ -28,12 +28,18 @@ Leave the window open while you read. Ctrl-C closes it.
 
 Start it with `./start.sh`, not by double-clicking `Reading Room.command`: macOS blocks a `.command` file that came in a downloaded zip. Anywhere, `READING_ROOM_VAULT=/path/to/your/vault npm start` works too.
 
-To look around before pointing it at your own notes, open the sample vault: `./start.sh sample-vault`.
+To look around before pointing it at your own notes, open the sample vault: `./start.sh sample-vault`. It is one invented person's year, kept the way a working vault is kept: patterns, events and decisions from their own life, concepts from five teachers, monthly sessions with a coach, tensions and questions, practices, and three maps.
 
 ### Updating
 
 - **If you downloaded it:** download and unzip the new release next to the old folder, then move the `data/` folder from the old folder into the new one. `data/` holds where you left off, what you've read, the access code and the vault it remembers. Your settings live in your vault, so they need nothing. Then start the new folder with `./start.sh`, and delete the old one when you're happy.
 - **If you cloned it:** `git pull`, then `npm install`, then `./start.sh`.
+
+## The cloud
+
+![A flight through the cloud of a real vault of about 250 notes](docs/cloud.gif)
+
+Every note is a star, coloured by its book, and every link is a line between two stars. Fly through it with W, A, S and D, or pick a page and the room flies you there. This flight is through a real vault of about 250 notes; the page titles shown are invented.
 
 ## Set it up with your AI
 

@@ -63,7 +63,7 @@ test('every crawled route answers', () => {
 
 test('three books on the shelf', () => {
   const spines = [...page('/').matchAll(/<a class="spine" href="\/book\/([^"]+)"/g)].map(m => decodeURIComponent(m[1]));
-  assert.deepEqual(spines, ['Ideas', 'Days', 'Making']);
+  assert.deepEqual(spines, ['Ideas Map', 'Days Map', 'Making Map']);
 });
 
 test('the cloud has three books and many links between them', () => {
@@ -90,12 +90,15 @@ test('questions: open, partly settled, just planted and settled', async () => {
   assert.match(html, /<span class="tag">partly settled<\/span>/);
   assert.match(html, /Just planted/);
   // A settled question leaves the room, and its own page says so.
-  assert.doesNotMatch(html, /Do I owe anyone an explanation/);
-  assert.match(await fetchText('/p/Do%20I%20owe%20anyone%20an%20explanation'), /A question you once held, now settled/);
+  assert.doesNotMatch(html, /Owing an Explanation vs Owing the Truth/);
+  assert.match(await fetchText('/p/Owing%20an%20Explanation%20vs%20Owing%20the%20Truth'), /A question you once held, now settled/);
+  // So does an answered question.
+  assert.doesNotMatch(html, /Should I Go Back in the Spring/);
+  assert.match(await fetchText('/p/Should%20I%20Go%20Back%20in%20the%20Spring'), /Something you were asking, now answered/);
 });
 
 test('the threads render, each with its pages in order', async () => {
-  for (const [id, first] of [['learning-to-wait', 'Waiting loses today'], ['saying-no', 'The promotion I turned down'], ['the-empty-afternoon', 'Three o’clock in the afternoon|Three o&#39;clock in the afternoon|Three o\'clock in the afternoon']]) {
+  for (const [id, first] of [['learning-to-wait', 'Waiting Loses Today'], ['saying-no', 'Promotion Turned Down'], ['the-empty-afternoon', 'The Three O(’|&#39;|\')Clock Itch']]) {
     const res = await fetch(`${base}/path/${id}`);
     assert.equal(res.status, 200, id);
     assert.match(await res.text(), new RegExp(first), id);
@@ -112,7 +115,7 @@ test('the inspect tool describes a vault and what the settings make of it', asyn
   const { execFileSync } = await import('node:child_process');
   const run = (dir) => execFileSync(process.execPath, [path.join(REPO, 'tools/inspect-vault.mjs'), dir], { encoding: 'utf8' });
   const sample = run(SAMPLE);
-  assert.match(sample, /^- type: \d+ notes — reflection \(\d+\), idea/m);
+  assert.match(sample, /^- type: \d+ notes — concept \(\d+\), event \(\d+\), pattern/m);
   assert.match(sample, /No problems\./);
   assert.match(sample, /Books: Ideas \(\d+ chapters, \d+ pages\); Days \(.*\); Making/);
   assert.match(sample, /saying-no: (\d+) of \1 notes found/);

@@ -129,15 +129,15 @@ test('every page carries the demo line and demo.js, before app.js', () => {
 });
 
 test('"new on the shelves" follows the notes\' date field, at the day after the newest date', () => {
-  assert.equal(sample.now.toISOString().slice(0, 10), '2025-12-15');
+  assert.equal(sample.now.toISOString().slice(0, 10), '2025-12-18');
   const since = sample.now.getTime() - 14 * 864e5;
-  const expected = sampleVault.library.filter(n => isPage(sampleVault, n) && Date.parse(n.fm.date) > since).map(n => n.title).sort();
+  const expected = sampleVault.library.filter(n => isPage(sampleVault, n) && Date.parse(n.fm.date_processed) > since).map(n => n.title).sort();
   assert.ok(expected.length > 0 && expected.length < 20, `${expected.length} new pages`);
   const home = fs.readFileSync(path.join(OUT, 'index.html'), 'utf8');
   assert.match(home, new RegExp(`<span class="num">${expected.length}</span>`));
   const fresh = fs.readFileSync(path.join(OUT, 'new/index.html'), 'utf8');
   for (const t of expected) assert.ok(fresh.includes(`>${t.replace(/'/g, '&#39;')}<`), `${t} is on /new`);
-  assert.match(home, /Monday 15 December/);
+  assert.match(home, /Thursday 18 December/);
 });
 
 // What a file or folder may be called anywhere: Windows, macOS, Linux, a static host.
