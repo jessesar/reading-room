@@ -2,6 +2,8 @@
 
 A calm place to read your Obsidian vault. It runs on your own computer, reads your notes and **never writes to them**, works with the internet off, and sends nothing anywhere. Obsidian stays the workshop; this is the library. Your notes become books with chapters, every page says whose voice it is in (your own, a teacher's, a session's), the questions you are holding wait in a room of their own, and the whole vault floats as a cloud you can fly through.
 
+> If it helps you, you can support my work: [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/J1V62CIRLR)
+
 ![A page in the Reading Room at night: the contents docked on the left with its chapter open, and the line under the title saying whose voice it is in](docs/read.jpg)
 
 ![The Reading Room's home page at night: today's page, the threads running through the year, and the books on their shelf](docs/home.jpg)
