@@ -32,9 +32,9 @@ The same word covers two things that pull opposite ways. Promoted to a tension: 
 ## Thread 2: Ruth and the teachers arrive separately
 | Session | The teacher who said it first |
 |---|---|
-| [[Whose Word Is Failure — Ruth, February]] | [[Opinions Disturb Us, Not Events]] (Epictetus) |
-| [[Resting Is Not Dropping — Ruth, June]] | [[Slackening Is Not Letting Go]] (Seneca) |
-| [[What the Fifth Day Would Be — Ruth, May]] | [[Time Is Given Away as if Free]] (Seneca) |
+| [[Whose Word Is Failure - Ruth, February]] | [[Opinions Disturb Us, Not Events]] (Epictetus) |
+| [[Resting Is Not Dropping - Ruth, June]] | [[Slackening Is Not Letting Go]] (Seneca) |
+| [[What the Fifth Day Would Be - Ruth, May]] | [[Time Is Given Away as if Free]] (Seneca) |
 
 Ruth has read none of them. Two sources reaching the same idea separately are worth more than one source said twice, so these three claims are held more firmly than the rest.
 

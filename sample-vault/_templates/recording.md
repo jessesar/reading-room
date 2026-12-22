@@ -9,7 +9,7 @@ themes:
 tags: [recording, ruth-hale, sessions]
 ---
 
-# Her Question — Ruth, Month
+# Her Question - Ruth, Month
 
 ## Context for the session
 What was brought.

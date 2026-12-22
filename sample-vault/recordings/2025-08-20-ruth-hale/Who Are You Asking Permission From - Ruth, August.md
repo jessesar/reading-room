@@ -11,7 +11,7 @@ themes:
 tags: [recording, ruth-hale, sessions]
 ---
 
-# Who Are You Asking Permission From — Ruth, August
+# Who Are You Asking Permission From - Ruth, August
 
 ## Context for the session
 The day with no plans, and the question whether it was all right to have enjoyed it that much.
@@ -31,4 +31,4 @@ Asking whether it is all right to have enjoyed something means checking with som
 ## Cross-links
 - [[A Day Without Plans August 2025]]
 - [[Idle Hours Count as Lost]] — the voice asked for permission sounds like this one.
-- [[Where You Are Good at Something Now — Ruth, July]] — last time.
+- [[Where You Are Good at Something Now - Ruth, July]] — last time.

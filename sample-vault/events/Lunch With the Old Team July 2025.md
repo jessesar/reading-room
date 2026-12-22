@@ -22,6 +22,6 @@ So long in the first chair that a lunch with friends felt like a crowd. **That i
 
 ## Related
 - [[One Chair for Solitude, Two for Friendship]]
-- [[Where You Are Good at Something Now — Ruth, July]]
+- [[Where You Are Good at Something Now - Ruth, July]]
 - [[Should I Go Back in the Spring]] (the question it raised)
 - [[Seneca]]

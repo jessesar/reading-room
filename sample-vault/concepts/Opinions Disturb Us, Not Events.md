@@ -18,10 +18,10 @@ What disturbs us is not what happens but what we tell ourselves about it. The ev
 
 ## Sources triangulated
 - [[Epictetus]], *Encheiridion*, 5 (the Stoic lane).
-- [[Whose Word Is Failure — Ruth, February]] — Ruth asked whose voice the story was in. It wasn't the speaker's. Her line was this one almost word for word, and she has never read Epictetus (the sessions lane).
+- [[Whose Word Is Failure - Ruth, February]] — Ruth asked whose voice the story was in. It wasn't the speaker's. Her line was this one almost word for word, and she has never read Epictetus (the sessions lane).
 
 ## Related
-- [[Whose Word Is Failure — Ruth, February]]
+- [[Whose Word Is Failure - Ruth, February]]
 - [[Change Means Being Thought a Fool]]
 - [[Calm Is Bought With Small Losses]]
 - [[Some Things Are Up to Us]]

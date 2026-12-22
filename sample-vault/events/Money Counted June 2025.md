@@ -22,4 +22,4 @@ Spending is lower now, without trying. The things bought to make the week bearab
 - [[How Much Is Enough]]
 - [[Cost Is Counted in Life]]
 - [[Three Days a Week at the Timber Yard]]
-- [[Resting Is Not Dropping — Ruth, June]]
+- [[Resting Is Not Dropping - Ruth, June]]

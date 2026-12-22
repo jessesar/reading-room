@@ -18,6 +18,6 @@ The phone stays on the kitchen table. Not a rule: an experiment for a month, whi
 On the way back, the reason for wanting the phone has usually gone.
 
 ## Related
-- [[Walk Before the Phone — Ruth, March]] (where it came from)
+- [[Walk Before the Phone - Ruth, March]] (where it came from)
 - [[Work Apps Deleted March 2025]]
 - [[Evenings Without Screens]]

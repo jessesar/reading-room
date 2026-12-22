@@ -27,7 +27,7 @@ Still there, eight months on. What changed is the running from it. See [[Boredom
 
 ## Sources
 - Own observation, April 2025.
-- Brought to Ruth: [[Leave the Afternoon Unfilled — Ruth, April]].
+- Brought to Ruth: [[Leave the Afternoon Unfilled - Ruth, April]].
 
 ## Related
 - [[Boredom as Signal or Habit]]

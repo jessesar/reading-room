@@ -11,7 +11,7 @@ themes:
 tags: [recording, ruth-hale, sessions]
 ---
 
-# Walk Before the Phone — Ruth, March
+# Walk Before the Phone - Ruth, March
 
 ## Context for the session
 First session after leaving. Three weeks of sleeping ten and eleven hours.
@@ -32,4 +32,4 @@ Habits change more easily as experiments than as rules. Told about the sleep, sh
 ## Cross-links
 - [[Walking Before the Phone]] — the experiment, kept.
 - [[Tired Felt Like Normal]] — what she was pleased about.
-- [[Whose Word Is Failure — Ruth, February]] — last time.
+- [[Whose Word Is Failure - Ruth, February]] — last time.

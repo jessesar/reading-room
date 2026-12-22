@@ -18,5 +18,5 @@ The first thing that felt like leaving, more than the speech or the card. Leavin
 ## Related
 - [[Last Day at the Office February 2025]]
 - [[Personal Email Once a Week]]
-- [[Walk Before the Phone — Ruth, March]]
+- [[Walk Before the Phone - Ruth, March]]
 - [[Walking Before the Phone]]

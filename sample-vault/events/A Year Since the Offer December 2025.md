@@ -20,7 +20,7 @@ A year ago this week the job was offered. An attempt to write down what has chan
 ## What did not
 Not better in the way imagined. Still restless in September. Still checking the bank balance at night. *But the weeks belong to me again, mostly, and I know what I would do with a Tuesday.*
 
-That was Ruth's question in [[A Tuesday Nobody Needs — Ruth, January]], answered in [[That Sounds Like a Tuesday — Ruth, December]].
+That was Ruth's question in [[A Tuesday Nobody Needs - Ruth, January]], answered in [[That Sounds Like a Tuesday - Ruth, December]].
 
 ## Related
 - [[Promotion Turned Down]]

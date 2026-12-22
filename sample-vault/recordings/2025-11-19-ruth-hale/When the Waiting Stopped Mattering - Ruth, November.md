@@ -10,7 +10,7 @@ themes:
 tags: [recording, ruth-hale, sessions]
 ---
 
-# When the Waiting Stopped Mattering — Ruth, November
+# When the Waiting Stopped Mattering - Ruth, November
 
 ## Context for the session
 A short one, with a cold. The garlic is in and won't be ready until July, and that doesn't bother.
@@ -30,4 +30,4 @@ Patience arrives without a date. She asked when the minding stopped. Unknown: so
 ## Cross-links
 - [[Garlic Planted October 2025]]
 - [[Waiting vs Putting Off]]
-- [[Tired in the Arms, Not Behind the Eyes — Ruth, October]] — last time.
+- [[Tired in the Arms, Not Behind the Eyes - Ruth, October]] — last time.

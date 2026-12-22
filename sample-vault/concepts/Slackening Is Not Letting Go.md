@@ -17,11 +17,11 @@ The fear in June: that resting would turn into giving up, a few months off becom
 
 ## Sources triangulated
 - [[Seneca]], *Of Peace of Mind* (the Stoic lane).
-- [[Resting Is Not Dropping — Ruth, June]] — Ruth, the same week, almost the same sentence, with a test added: you know which you are doing by whether you still think of the thing kindly (the sessions lane).
+- [[Resting Is Not Dropping - Ruth, June]] - Ruth, the same week, almost the same sentence, with a test added: you know which you are doing by whether you still think of the thing kindly (the sessions lane).
 - [[Beds Put to Sleep November 2025]] — the garden's version.
 
 ## Related
 - [[Fields Need Fallow Years]]
-- [[Resting Is Not Dropping — Ruth, June]]
+- [[Resting Is Not Dropping - Ruth, June]]
 - [[Should I Go Back in the Spring]]
 - [[Seneca]]

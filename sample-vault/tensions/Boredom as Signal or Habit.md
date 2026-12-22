@@ -31,4 +31,4 @@ What would move it: an afternoon where the itch does not fade, however long it i
 - [[The Three O'Clock Itch]]
 - [[Boredom Is a Machine Winding Down]]
 - [[Idle Hours Count as Lost]]
-- [[Restlessness Can Be Weather — Ruth, September]]
+- [[Restlessness Can Be Weather - Ruth, September]]

@@ -20,7 +20,7 @@ If it was burnout, rest fixes it, and in a year the same kind of job could be do
 They predict different futures. Burnout says go back, rested. Wrong work says don't go back at all.
 
 ## Current state / criterion
-**Partially resolved, October 2025.** Three days at the timber yard tire the arms, not the head ([[Tired in the Arms, Not Behind the Eyes — Ruth, October]]). That points to the kind of work, not only the amount. But it has been one month.
+**Partially resolved, October 2025.** Three days at the timber yard tire the arms, not the head ([[Tired in the Arms, Not Behind the Eyes - Ruth, October]]). That points to the kind of work, not only the amount. But it has been one month.
 
 ## Watch the easy answer
 *The wrong work* is the answer that justifies the year. That is a reason to want more than one month of evidence before trusting it.

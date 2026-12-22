@@ -12,7 +12,7 @@ date_processed: 2025-06-18
 A request gets a day before it gets an answer. Unless it is urgent, and very little is.
 
 ## Why
-At work answers came within minutes, with pride. Half the yeses were said before the question was understood. From [[Resting Is Not Dropping — Ruth, June]].
+At work answers came within minutes, with pride. Half the yeses were said before the question was understood. From [[Resting Is Not Dropping - Ruth, June]].
 
 Epictetus has a line for it, about the moment someone provokes you:
 

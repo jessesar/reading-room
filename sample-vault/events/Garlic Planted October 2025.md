@@ -16,5 +16,5 @@ Nine months. A year ago, nine minutes waiting for a page to load was too long.
 
 ## Related
 - [[Seed Trays Sown March 2025]] (the same lesson, in spring)
-- [[When the Waiting Stopped Mattering — Ruth, November]]
+- [[When the Waiting Stopped Mattering - Ruth, November]]
 - [[Beds Put to Sleep November 2025]]

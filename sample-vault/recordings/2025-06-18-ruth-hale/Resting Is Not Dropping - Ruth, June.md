@@ -11,7 +11,7 @@ themes:
 tags: [recording, ruth-hale, sessions]
 ---
 
-# Resting Is Not Dropping — Ruth, June
+# Resting Is Not Dropping - Ruth, June
 
 ## Context for the session
 Money. The fear that stopping for too long means never starting again.
@@ -35,4 +35,4 @@ One day's grace before answering any request.
 ## Cross-links
 - [[A Day's Grace Before Answering]] — the practice that came from it.
 - [[Money Counted June 2025]] — what the fear was about.
-- [[What the Fifth Day Would Be — Ruth, May]] — last time.
+- [[What the Fifth Day Would Be - Ruth, May]] — last time.

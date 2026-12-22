@@ -28,6 +28,6 @@ Seneca says waiting is the great obstacle to living ([[Waiting Loses Today]]). E
 ## Related
 - [[Waiting Loses Today]]
 - [[Nothing Great Is Produced Suddenly]]
-- [[When the Waiting Stopped Mattering — Ruth, November]]
+- [[When the Waiting Stopped Mattering - Ruth, November]]
 - [[Garlic Planted October 2025]]
 - [[Year Threads (First Half)]]

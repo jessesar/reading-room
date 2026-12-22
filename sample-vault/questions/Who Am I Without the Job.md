@@ -23,4 +23,4 @@ Not a single answer, probably. A form, filled in without hesitating.
 - [[The True Answer Costs Least]]
 - [[Making or Hiding in the Shed]]
 - [[No One Belongs to Himself]]
-- [[Whose Word Is Failure — Ruth, February]]
+- [[Whose Word Is Failure - Ruth, February]]

@@ -11,7 +11,7 @@ themes:
 tags: [recording, ruth-hale, sessions]
 ---
 
-# Whose Word Is Failure — Ruth, February
+# Whose Word Is Failure - Ruth, February
 
 ## Context for the session
 Notice handed in. The feeling, said out loud: failure.
@@ -34,5 +34,5 @@ When the story starts, say *that's the story*, and put the kettle on.
 
 ## Cross-links
 - [[Last Day at the Office February 2025]] — eight days later.
-- [[A Tuesday Nobody Needs — Ruth, January]] — last time.
+- [[A Tuesday Nobody Needs - Ruth, January]] — last time.
 - [[Who Am I Without the Job]]

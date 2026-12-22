@@ -8,14 +8,14 @@ Kept by hand, newest entry first: one entry for each evening something happened,
 - [[Boredom as Signal or Habit]]: current state updated, still open.
 
 ## 2025-12-14 — A year since the offer
-- New note [[A Year Since the Offer December 2025]], written after [[That Sounds Like a Tuesday — Ruth, December]].
+- New note [[A Year Since the Offer December 2025]], written after [[That Sounds Like a Tuesday - Ruth, December]].
 - Not done: the third chair. Still a gap in [[One Chair for Solitude, Two for Friendship]].
 
 ## 2025-12-07 — The bench is on the back step
 - [[Bench Finished December 2025]]. Oil next, then a season outside.
 
 ## 2025-11-19 — Waiting, with a cold
-- [[When the Waiting Stopped Mattering — Ruth, November]].
+- [[When the Waiting Stopped Mattering - Ruth, November]].
 - [[Waiting vs Putting Off]] moved to partially resolved.
 
 ## 2025-11-16 — The itch, eight months on
@@ -25,21 +25,21 @@ Kept by hand, newest entry first: one entry for each evening something happened,
 - Twenty cloves. Ready in July. [[Garlic Planted October 2025]].
 
 ## 2025-10-15 — Two kinds of tired
-- [[Tired in the Arms, Not Behind the Eyes — Ruth, October]].
+- [[Tired in the Arms, Not Behind the Eyes - Ruth, October]].
 - [[Burnout or the Wrong Work]] moved to partially resolved. [[Should I Go Back in the Spring]] answered.
 
 ## 2025-10-06 — First day at the timber yard
 - Decision note [[Three Days a Week at the Timber Yard]].
 
 ## 2025-09-17 — Weather, not a message
-- [[Restlessness Can Be Weather — Ruth, September]]. New note [[September Asks for a New Start]].
+- [[Restlessness Can Be Weather - Ruth, September]]. New note [[September Asks for a New Start]].
 
 ## 2025-08-29 — Blight took the tomatoes
 - Every plant, in two days. [[Want What Happens]] read again and written up.
 
 ## 2025-08-20 — Finished the stool
 - [[First Stool Finished August 2025]]. Pat sat on it first.
-- Same day: [[Who Are You Asking Permission From — Ruth, August]].
+- Same day: [[Who Are You Asking Permission From - Ruth, August]].
 
 ## 2025-08-14 — A day with no plans
 - [[A Day Without Plans August 2025]]. The argument it started: [[Idle Hours Count as Lost]].
@@ -55,7 +55,7 @@ Kept by hand, newest entry first: one entry for each evening something happened,
 - [[Broad Beans Through the Frost March 2025]] updated; new note [[The Bean Field Is a Day's Work]].
 
 ## 2025-05-26 — Told Callum no
-- Decision note [[Callum's Startup Declined]], after [[What the Fifth Day Would Be — Ruth, May]].
+- Decision note [[Callum's Startup Declined]], after [[What the Fifth Day Would Be - Ruth, May]].
 
 ## 2025-05-07 — Finished the first box
 - [[First Box Finished May 2025]]. The gap left unfilled.
@@ -76,7 +76,7 @@ Kept by hand, newest entry first: one entry for each evening something happened,
 - [[Last Day at the Office February 2025]]. Forty-one pages of handover.
 
 ## 2025-01-22 — First session with Ruth
-- [[A Tuesday Nobody Needs — Ruth, January]]. Source note [[Ruth Hale]] started.
+- [[A Tuesday Nobody Needs - Ruth, January]]. Source note [[Ruth Hale]] started.
 - [[The No List]] started a week later.
 
 ## 2025-01-09 — Said no to the promotion

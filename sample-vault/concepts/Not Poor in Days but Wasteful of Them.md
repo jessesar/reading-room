@@ -29,7 +29,7 @@ Read on the 6:52 train, three days after the [[Promotion Turned Down]]. For two 
 - [[Time Is Given Away as if Free]] — Seneca again, on who the days go to.
 
 > [!gap] What using it would look like
-> The claim says what not to do. What a well-used day looks like was not known in January. See [[That Sounds Like a Tuesday — Ruth, December]].
+> The claim says what not to do. What a well-used day looks like was not known in January. See [[That Sounds Like a Tuesday - Ruth, December]].
 
 ## Related
 - [[Promotion Turned Down]]

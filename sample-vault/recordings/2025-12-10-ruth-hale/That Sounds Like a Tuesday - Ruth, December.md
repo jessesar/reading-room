@@ -10,7 +10,7 @@ themes:
 tags: [recording, ruth-hale, sessions]
 ---
 
-# That Sounds Like a Tuesday — Ruth, December
+# That Sounds Like a Tuesday - Ruth, December
 
 ## Context for the session
 The last session of the year. She asked the January question again: what would you do with a Tuesday if nobody needed anything from you?
@@ -28,6 +28,6 @@ The answer to the year's question turned out to be a plain weekday. Sharpen the 
 - [[Not Poor in Days but Wasteful of Them]] — what using the days looks like, at last.
 
 ## Cross-links
-- [[A Tuesday Nobody Needs — Ruth, January]] — the question.
+- [[A Tuesday Nobody Needs - Ruth, January]] — the question.
 - [[A Year Since the Offer December 2025]]
-- [[When the Waiting Stopped Mattering — Ruth, November]] — last time.
+- [[When the Waiting Stopped Mattering - Ruth, November]] — last time.

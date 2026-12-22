@@ -26,7 +26,7 @@ It is not free; it pays. But it is the first work in years chosen for itself.
 - **Selling stools.** Too early, and it would turn the shed into a second job. See [[What to Charge for a Stool]].
 
 ## What would justify revisiting
-If Wednesday evenings start to feel tired *behind the eyes* again rather than in the arms. See [[Tired in the Arms, Not Behind the Eyes — Ruth, October]].
+If Wednesday evenings start to feel tired *behind the eyes* again rather than in the arms. See [[Tired in the Arms, Not Behind the Eyes - Ruth, October]].
 
 ## Related
 - [[Burnout or the Wrong Work]]

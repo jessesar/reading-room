@@ -29,7 +29,7 @@ Six more months and about forty-five notes: the empty day, the timber yard, the 
 Two teachers against one, and the day itself on their side. **Held with care**: it is also the answer that suits the year best.
 
 ## Thread 2: work judged by where it tires
-- [[Tired in the Arms, Not Behind the Eyes — Ruth, October]] — the test that moved [[Burnout or the Wrong Work]].
+- [[Tired in the Arms, Not Behind the Eyes - Ruth, October]] — the test that moved [[Burnout or the Wrong Work]].
 - [[Three Days a Week at the Timber Yard]] — chosen for what it is, not what it leads to.
 - [[Cost Is Counted in Life]] — the sum that made a third of the pay enough.
 
@@ -41,7 +41,7 @@ Two teachers against one, and the day itself on their side. **Held with care**: 
 | [[Bad Joints Are Part of the Count]] | ninety-four to go |
 | [[Bench Finished December 2025]] | a season outside to go grey |
 
-The waiting stopped bothering some time between the seed trays and the glue ([[When the Waiting Stopped Mattering — Ruth, November]]).
+The waiting stopped bothering some time between the seed trays and the glue ([[When the Waiting Stopped Mattering - Ruth, November]]).
 
 ## Resolving the four prompts from the first half
 1. **A whole day with nothing in it** — delivered. Lived, not lost.

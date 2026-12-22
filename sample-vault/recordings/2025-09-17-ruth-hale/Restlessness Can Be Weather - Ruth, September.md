@@ -11,7 +11,7 @@ themes:
 tags: [recording, ruth-hale, sessions]
 ---
 
-# Restlessness Can Be Weather — Ruth, September
+# Restlessness Can Be Weather - Ruth, September
 
 ## Context for the session
 Restless. Job adverts. The blight.
@@ -32,4 +32,4 @@ Restlessness is not always a message; sometimes it is weather, and it passes. Th
 ## Cross-links
 - [[September Asks for a New Start]]
 - [[Boredom as Signal or Habit]]
-- [[Who Are You Asking Permission From — Ruth, August]] — last time.
+- [[Who Are You Asking Permission From - Ruth, August]] — last time.

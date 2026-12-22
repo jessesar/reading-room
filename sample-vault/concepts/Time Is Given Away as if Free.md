@@ -20,7 +20,7 @@ People guard their money and hand out their hours. Nobody gives cash to whoever 
 
 ## Sources triangulated
 - [[Cost Is Counted in Life]] — [[Thoreau]] puts a price on the same hours.
-- [[What the Fifth Day Would Be — Ruth, May]] — Ruth's version: what would you be giving the extra day to.
+- [[What the Fifth Day Would Be - Ruth, May]] — Ruth's version: what would you be giving the extra day to.
 
 ## Related
 - [[Not Poor in Days but Wasteful of Them]]

@@ -11,7 +11,7 @@ themes:
 tags: [recording, ruth-hale, sessions]
 ---
 
-# A Tuesday Nobody Needs — Ruth, January
+# A Tuesday Nobody Needs - Ruth, January
 
 ## Context for the session
 First session. Two weeks after the [[Promotion Turned Down]], still in the job, working out the notice. Forty minutes of talking about the promotion; she wrote almost nothing down.
@@ -34,5 +34,5 @@ Notice each time a yes comes before the other person has finished asking.
 
 ## Cross-links
 - [[The No List]] — started a week later, from the noticing.
-- [[That Sounds Like a Tuesday — Ruth, December]] — where the question was answered.
+- [[That Sounds Like a Tuesday - Ruth, December]] — where the question was answered.
 - [[A Year Since the Offer December 2025]]

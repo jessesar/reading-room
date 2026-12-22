@@ -16,14 +16,14 @@ Tiredness that lasts long enough stops feeling like tiredness and starts feeling
 ## Where it shows up
 - Eleven hours of sleep, three nights running. Then ten. Then nine, where it has stayed.
 - The fourth morning: the light different, no idea of the time, and for the first time in years it not mattering.
-- Later, the test for it: tired in the arms, or tired behind the eyes. See [[Tired in the Arms, Not Behind the Eyes — Ruth, October]].
+- Later, the test for it: tired in the arms, or tired behind the eyes. See [[Tired in the Arms, Not Behind the Eyes - Ruth, October]].
 
 ## What it is not
 Not laziness arriving now that there is room for it. Seneca would call it the field resting ([[Fields Need Fallow Years]]). From inside, it felt more like something held up with both arms, finally set down.
 
 ## Sources
 - Own observation, March 2025.
-- Ruth's response: [[Walk Before the Phone — Ruth, March]].
+- Ruth's response: [[Walk Before the Phone - Ruth, March]].
 
 ## Related
 - [[Burnout or the Wrong Work]] (what the tiredness was a sign of)

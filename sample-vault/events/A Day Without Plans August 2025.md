@@ -16,7 +16,7 @@ Toast in the garden. Some Montaigne. A blackbird working its way along the bean 
 By Seneca's accounts, nothing was done. It keeps coming back as one of the best days of the year. The gap between those two is the argument in [[Idle Hours Count as Lost]] and [[A Day Lived Is Not a Day Lost]].
 
 ## Related
-- [[Who Are You Asking Permission From — Ruth, August]] (Ruth asked about it)
+- [[Who Are You Asking Permission From - Ruth, August]] (Ruth asked about it)
 - [[The Three O'Clock Itch]] (the same empty hours, in April)
 - [[Boredom Is a Machine Winding Down]]
 - [[Year Threads (Second Half)]]

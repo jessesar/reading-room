@@ -20,7 +20,7 @@ The last essay he wrote, near the end of his life, ill for years and very tired 
 ## Sources triangulated
 - [[Montaigne]], "Of Experience" (the essay lane).
 - [[A Broad Margin Is Not Lost Time]] — [[Thoreau]] on the same side.
-- [[Who Are You Asking Permission From — Ruth, August]] — Ruth, asked whether enjoying an empty day was all right.
+- [[Who Are You Asking Permission From - Ruth, August]] - Ruth, asked whether enjoying an empty day was all right.
 
 ## Related
 - [[Idle Hours Count as Lost]] (the other side)

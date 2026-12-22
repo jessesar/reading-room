@@ -27,5 +27,5 @@ Wishing it to have happened is further than can be gone. Stopping arguing with i
 ## Related
 - [[Calm Is Bought With Small Losses]] (where to start practising)
 - [[Some Things Are Up to Us]]
-- [[Restlessness Can Be Weather — Ruth, September]] (the same month)
+- [[Restlessness Can Be Weather - Ruth, September]] (the same month)
 - [[Epictetus]]

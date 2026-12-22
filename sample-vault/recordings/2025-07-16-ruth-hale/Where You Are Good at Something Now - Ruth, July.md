@@ -11,7 +11,7 @@ themes:
 tags: [recording, ruth-hale, sessions]
 ---
 
-# Where You Are Good at Something Now — Ruth, July
+# Where You Are Good at Something Now - Ruth, July
 
 ## Context for the session
 After the lunch with the old team. *A ghost at my own wake.*
@@ -32,4 +32,4 @@ What is missed about a job is often not the job but being good at something. She
 ## Cross-links
 - [[Lunch With the Old Team July 2025]]
 - [[Watering by Hand]]
-- [[Resting Is Not Dropping — Ruth, June]] — last time.
+- [[Resting Is Not Dropping - Ruth, June]] — last time.

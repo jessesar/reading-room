@@ -11,7 +11,7 @@ themes:
 tags: [recording, ruth-hale, sessions]
 ---
 
-# Leave the Afternoon Unfilled — Ruth, April
+# Leave the Afternoon Unfilled - Ruth, April
 
 ## Context for the session
 Boredom, mostly. Three in the afternoon. The feeling of wasting the time that had been fought for.
@@ -34,4 +34,4 @@ An empty afternoon is worth leaving empty long enough to find out what it holds.
 - [[The Three O'Clock Itch]]
 - [[The True Answer Costs Least]] — her second question, answered.
 - [[Boredom as Signal or Habit]]
-- [[Walk Before the Phone — Ruth, March]] — last time.
+- [[Walk Before the Phone - Ruth, March]] — last time.

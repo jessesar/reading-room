@@ -26,6 +26,6 @@ If the savings ran out with nothing that pays, or if a year away showed the prob
 
 ## Related
 - [[Last Day at the Office February 2025]] (what came next)
-- [[A Tuesday Nobody Needs — Ruth, January]] (Ruth heard it first)
+- [[A Tuesday Nobody Needs - Ruth, January]] (Ruth heard it first)
 - [[The No List]] (its first entry)
 - [[A Year Since the Offer December 2025]]

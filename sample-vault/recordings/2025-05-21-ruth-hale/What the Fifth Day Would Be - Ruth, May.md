@@ -11,7 +11,7 @@ themes:
 tags: [recording, ruth-hale, sessions]
 ---
 
-# What the Fifth Day Would Be — Ruth, May
+# What the Fifth Day Would Be - Ruth, May
 
 ## Context for the session
 Callum's offer. All the reasons it would be different this time, laid out. She let them finish.
@@ -32,4 +32,4 @@ The truth of an offer is in its ordinary days, not its terms. Her question: on t
 ## Cross-links
 - [[Callum's Startup Declined]] — what was decided.
 - [[What to Charge for a Stool]] — the money question underneath.
-- [[Leave the Afternoon Unfilled — Ruth, April]] — last time.
+- [[Leave the Afternoon Unfilled - Ruth, April]] — last time.

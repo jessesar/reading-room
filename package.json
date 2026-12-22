@@ -1,6 +1,6 @@
 {
   "name": "reading-room",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "A calm local reader for your Obsidian vault",
   "main": "src/server.js",
   "scripts": {

@@ -43,18 +43,18 @@ The map of the year itself, more or less in order: leaving, the strange empty sp
 Once a month, in her front room, with the radiator that ticks.
 
 - [[Ruth Hale]]
-- [[A Tuesday Nobody Needs — Ruth, January]]
-- [[Whose Word Is Failure — Ruth, February]]
-- [[Walk Before the Phone — Ruth, March]]
-- [[Leave the Afternoon Unfilled — Ruth, April]]
-- [[What the Fifth Day Would Be — Ruth, May]]
-- [[Resting Is Not Dropping — Ruth, June]]
-- [[Where You Are Good at Something Now — Ruth, July]]
-- [[Who Are You Asking Permission From — Ruth, August]]
-- [[Restlessness Can Be Weather — Ruth, September]]
-- [[Tired in the Arms, Not Behind the Eyes — Ruth, October]]
-- [[When the Waiting Stopped Mattering — Ruth, November]]
-- [[That Sounds Like a Tuesday — Ruth, December]]
+- [[A Tuesday Nobody Needs - Ruth, January]]
+- [[Whose Word Is Failure - Ruth, February]]
+- [[Walk Before the Phone - Ruth, March]]
+- [[Leave the Afternoon Unfilled - Ruth, April]]
+- [[What the Fifth Day Would Be - Ruth, May]]
+- [[Resting Is Not Dropping - Ruth, June]]
+- [[Where You Are Good at Something Now - Ruth, July]]
+- [[Who Are You Asking Permission From - Ruth, August]]
+- [[Restlessness Can Be Weather - Ruth, September]]
+- [[Tired in the Arms, Not Behind the Eyes - Ruth, October]]
+- [[When the Waiting Stopped Mattering - Ruth, November]]
+- [[That Sounds Like a Tuesday - Ruth, December]]
 
 ## Tensions
 - [[Burnout or the Wrong Work]] (partially resolved)

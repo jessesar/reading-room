@@ -21,7 +21,7 @@ Not that the true answer is braver. It is easier, once said. The cost of the oth
 
 ## Sources
 - Own observation, April 2025.
-- Named by Ruth's question, which answer costs least to say: [[Leave the Afternoon Unfilled — Ruth, April]].
+- Named by Ruth's question, which answer costs least to say: [[Leave the Afternoon Unfilled - Ruth, April]].
 
 ## Related
 - [[Change Means Being Thought a Fool]]

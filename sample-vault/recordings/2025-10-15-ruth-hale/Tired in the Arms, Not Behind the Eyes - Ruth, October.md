@@ -11,7 +11,7 @@ themes:
 tags: [recording, ruth-hale, sessions]
 ---
 
-# Tired in the Arms, Not Behind the Eyes — Ruth, October
+# Tired in the Arms, Not Behind the Eyes - Ruth, October
 
 ## Context for the session
 Two weeks into the timber yard, and the worry that it meant going backwards: a job again.
@@ -33,4 +33,4 @@ Where the tiredness sits says something about the work. She asked about Wednesda
 - [[Three Days a Week at the Timber Yard]]
 - [[Burnout or the Wrong Work]] — the tension this moved.
 - [[Tired Felt Like Normal]]
-- [[Restlessness Can Be Weather — Ruth, September]] — last time.
+- [[Restlessness Can Be Weather - Ruth, September]] — last time.
