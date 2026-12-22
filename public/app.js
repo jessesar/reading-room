@@ -200,26 +200,45 @@
   const drawerBody = $('.drawer-body');
   const contentsBtn = $('[data-contents]');
 
-  async function openDrawer() {
-    closePeek();
-    closeAsk?.();
+  // On wide screens a reading page can keep the contents docked as a
+  // column beside the text; the choice is remembered (rr-dock), and the
+  // head script sets html.docked before first paint so nothing jumps.
+  const dockWide = matchMedia('(min-width: 70em)');
+  const dockPage = document.body.matches('.is-page, .is-book, .is-path');
+  const canDock = () => dockPage && dockWide.matches;
+  const docked = () => canDock() && document.documentElement.classList.contains('docked');
+
+  async function fillDrawer() {
     const book = $('main.book');
     const t = page?.dataset.title || '';
     const via = page?.dataset.via || (book ? `book:${book.dataset.book}:-1` : '');
-    try {
-      const res = await fetch(`/api/contents?t=${encodeURIComponent(t)}&via=${encodeURIComponent(via)}`);
-      drawerBody.innerHTML = (await res.json()).html;
-    } catch { location.href = '/'; return; }
+    const res = await fetch(`/api/contents?t=${encodeURIComponent(t)}&via=${encodeURIComponent(via)}`);
+    drawerBody.innerHTML = (await res.json()).html;
+    const cur = $('[aria-current="page"]', drawerBody);
+    if (cur) cur.scrollIntoView({ block: 'center' });
+  }
+  function setDock(on) {
+    document.documentElement.classList.toggle('docked', on);
+    try { localStorage.setItem('rr-dock', on ? '1' : '0'); } catch {}
+    drawer.setAttribute('aria-hidden', String(!on));
+    contentsBtn.setAttribute('aria-expanded', String(on));
+    if (on) fillDrawer().catch(() => {});
+  }
+
+  async function openDrawer() {
+    closePeek();
+    closeAsk?.();
+    if (canDock()) { setDock(true); return; }
+    try { await fillDrawer(); } catch { location.href = '/'; return; }
     scrim.hidden = false;
     requestAnimationFrame(() => { scrim.classList.add('on'); drawer.classList.add('on'); });
     drawer.setAttribute('aria-hidden', 'false');
     contentsBtn.setAttribute('aria-expanded', 'true');
     bar.classList.remove('away');
-    const cur = $('[aria-current="page"]', drawerBody);
-    if (cur) cur.scrollIntoView({ block: 'center' });
     $('.drawer-close').focus({ preventScroll: true });
   }
   function closeDrawer() {
+    if (docked()) { setDock(false); contentsBtn.focus({ preventScroll: true }); return; }
     if (!drawer.classList.contains('on')) return;
     drawer.classList.remove('on');
     if (!peek.classList.contains('on') && !askEl?.classList.contains('on')) {
@@ -230,14 +249,25 @@
     contentsBtn.setAttribute('aria-expanded', 'false');
     contentsBtn.focus({ preventScroll: true });
   }
-  contentsBtn?.addEventListener('click', (e) => { e.stopPropagation(); drawer.classList.contains('on') ? closeDrawer() : openDrawer(); });
+  contentsBtn?.addEventListener('click', (e) => { e.stopPropagation(); drawer.classList.contains('on') || docked() ? closeDrawer() : openDrawer(); });
   document.addEventListener('click', (e) => {
     if (!e.target.closest('[data-contents-open]')) return;
     e.preventDefault(); e.stopPropagation(); openDrawer();
   });
   $('.drawer-close').addEventListener('click', closeDrawer);
-  scrim.addEventListener('click', closeDrawer);
-  addEventListener('keydown', (e) => { if (e.key === 'Escape') closeDrawer(); });
+  // The scrim and Esc only put away the overlay, never the docked column.
+  scrim.addEventListener('click', () => { if (!docked()) closeDrawer(); });
+  addEventListener('keydown', (e) => { if (e.key === 'Escape' && !docked()) closeDrawer(); });
+  const syncDock = () => {
+    const on = docked();
+    if (on && drawer.classList.contains('on')) { drawer.classList.remove('on'); scrim.classList.remove('on'); scrim.hidden = true; }
+    if (on || !drawer.classList.contains('on')) {
+      drawer.setAttribute('aria-hidden', String(!on));
+      contentsBtn?.setAttribute('aria-expanded', String(on));
+    }
+    if (on && !drawerBody.firstChild) fillDrawer().catch(() => {});
+  };
+  if (contentsBtn) { syncDock(); dockWide.addEventListener('change', syncDock); }
   // Swipe the drawer back to the left to put it away.
   let dx0 = null;
   drawer.addEventListener('touchstart', (e) => { dx0 = e.touches[0].clientX; }, { passive: true });

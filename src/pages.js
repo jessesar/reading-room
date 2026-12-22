@@ -59,7 +59,8 @@ export function layout({ v, title, body, bodyClass = '', home = false, head = ''
 (function(){var d=document.documentElement,t=localStorage.getItem('rr-theme')||'auto';
 var n=t==='night'||(t==='auto'&&matchMedia('(prefers-color-scheme: dark)').matches);
 d.dataset.theme=n?'night':'day';d.dataset.themeChoice=t;
-var s=localStorage.getItem('rr-size');if(s)d.style.setProperty('--size',s);})();
+var s=localStorage.getItem('rr-size');if(s)d.style.setProperty('--size',s);
+if(localStorage.getItem('rr-dock')==='1')d.classList.add('docked');})();
 </script>
 <link rel="stylesheet" href="/static/style.css">
 <link rel="manifest" href="/manifest.webmanifest">

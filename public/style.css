@@ -388,7 +388,7 @@ a.wl.is-peeking { background: color-mix(in srgb, var(--v-session) 18%, transpare
   .is-page:not(:has(.rail)) .page { margin-left: max(2rem, calc(50% - var(--measure) / 2 - 7rem)); margin-right: 0; }
 }
 @media (min-width: 1500px) {
-  .page .callout-contradiction {
+  html:not(.docked) .page .callout-contradiction {
     float: right;
     clear: right;
     width: 12.5rem;
@@ -1092,12 +1092,29 @@ body.turning-prev main { transform: translateX(2.5rem); }
 .drawer-foot { margin-top: 2rem; font-style: italic; }
 .drawer-foot a { color: var(--ink-3); }
 
+/* Docked: on wide screens a reading page keeps the contents as a column
+   beside the text, with no scrim. Home, the cloud, history and search
+   never dock. */
+@media (min-width: 70em) {
+  html.docked body:is(.is-page, .is-book, .is-path) { padding-left: 20rem; }
+  html.docked body:is(.is-page, .is-book, .is-path) .drawer {
+    width: 20rem; z-index: 35; transform: none; visibility: visible; transition: none;
+    box-shadow: 1px 0 0 var(--rule);
+  }
+  html.docked body:is(.is-page, .is-book, .is-path) .thread { left: 20rem; }
+  /* The docked contents replaces the rail; the text centres in what is left,
+     and margin notes stay in the text (see the 1500px rule). */
+  html.docked body.is-page .rail { display: none; }
+  html.docked body.is-page .page { margin-left: auto; margin-right: auto; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
 }
 
 @media print {
-  .bar, .thread, .progress, .peek, .ask, .scrim, .turn { display: none !important; }
+  .bar, .thread, .progress, .peek, .ask, .scrim, .turn, .drawer { display: none !important; }
+  body { padding-left: 0 !important; }
   body { background: white; color: black; }
 }
 
